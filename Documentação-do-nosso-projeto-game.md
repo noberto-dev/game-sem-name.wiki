@@ -6,7 +6,7 @@ Welcome to the game-sem-name wiki!
 
 **Resumo do projeto:** O jogo será um 2D pixel de ação, Metroidvania de plataforma, em uma ambientação futurista e Dark Fantasy, mesclando um tema entre fé e ciência. Utilizaremos a engine Unity para renderização e o .NET 2.1 Standard.
 
-**Objetivo**: Criar um jogo funcional e modular, aplicando os conceitos e paradigmas ensinados na matéria de POO e além disso, entregar um projeto de experiência única, mas com recursos de outros jogos (combate, nível, desbloqueio de outras áreas já visitadas, entre muitos outros.).
+**Objetivo**: Criar um jogo funcional e modular, aplicando os conceitos e paradigmas ensinados na matéria de POO e além disso, entregar um projeto de experiência única, mas com recursos conhecidos de outros jogos (combate, nível, desbloqueio de outras áreas em locais já visitados, entre muitos outros).
 ##
 
 ## 2 - **Descrição detalhada do projeto**
