@@ -56,7 +56,7 @@ Metroidvania é uma categoria de jogos criada com base na gameplay de alguns jog
 * Instalação e Configuração (1 dia)
 
    * Instalar Unity e configurar o ambiente
-*Conceitos Básicos de Unity (2 semanas)
+* Conceitos Básicos de Unity (2 semanas)
 
    * Interface do Unity
    * GameObjects e Components
