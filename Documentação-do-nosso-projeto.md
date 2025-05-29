@@ -19,3 +19,10 @@ Metroidvania é uma categoria de jogos criada com base na gameplay de alguns jog
 
 * Motor do Jogo
 
+* Interface Gráfica
+
+** Algumas fases dispostas em grandes cenários que são exploráveis.
+** Jogo em tela cheia
+** Serão dispostos na tela as armas e poderes (possivelmente), barra de vida, level e uma barrinha de poderes.
+
+*
