@@ -13,7 +13,7 @@ Welcome to the game-sem-name wiki!
 
 ### O que é um Metroidvania?
 
-Metroidvania é uma categoria de jogos criada com base na gameplay de alguns jogos antigos famosos: Metroid e Castlevania. Esses jogos tinham algumas mecânicas que os tornaram únicos, como o backtracking, que faz o jogador retornar a áreas já visitadas, mapa interconectado, desbloqueio de habilidades e sidescrolling, uma visão lateralizada.
+Metroidvania é uma sub-categoria de jogos criada com base na gameplay de alguns games antigos famosos: Metroid e Castlevania. Esses jogos tinham algumas mecânicas que os tornaram únicos, como o backtracking, que faz o jogador retornar a áreas já visitadas, mapa interconectado, desbloqueio de habilidades e sidescrolling e uma visão lateralizada.
 
 ### 2.1 Funcionalidades do jogo
 
