@@ -1,3 +1,4 @@
+
 Welcome to the game-sem-name wiki!
 # Documentação do Projeto: 
 
@@ -20,9 +21,9 @@ Metroidvania é uma sub-categoria de jogos criada com base na gameplay de alguns
 * Motor do Jogo
 
 * Interface Gráfica:
-  * Jogo de plataforma. Ex: Mário, Castlevania, etc.
+  * Jogo de plataforma. Ex: Dead Cells, Castlevania, etc.
   * Algumas fases dispostas em grandes cenários que são exploráveis.
-  * Jogo em tela cheia
+  * Jogo em tela cheia.
   * Serão dispostos na tela as armas e poderes (possivelmente), barra de vida, level e uma barrinha de poderes.
 
 * Extras:
@@ -34,101 +35,90 @@ Metroidvania é uma sub-categoria de jogos criada com base na gameplay de alguns
 
 ## **3 - Roadmap: Etapas de entrega do projeto**
 
-### Fase 1: Fundamentos de C# e POO (30 dias)
+### Fase 1: Fundamentos de C# e POO (30 dias)  
 *Período: 5 de maio a 4 de junho*
 
 * Introdução ao C# (1 semana)
-
    * Sintaxe básica
    * Tipos de dados
    * Estruturas de controle (if, loops)
-   * Programação Orientada a Objetos (POO) (3 semanas)
 
-* Classes e Objetos
+* Programação Orientada a Objetos (POO) (3 semanas)
+   * Classes e Objetos
    * Herança
    * Polimorfismo
    * Encapsulamento
    * Interfaces
 
-### Fase 2: Introdução à Unity (30 dias)
-*Período: 5 de junho a 4 de julho*
+### Fase 2: Introdução à Unity, Versionamento e Planejamento do Jogo (40 dias)  
+*Período: 5 de junho a 14 de julho*
 
-* Instalação e Configuração (1 dia)
-
+* Instalação e Configuração (2 semanas)
    * Instalar Unity e configurar o ambiente
-* Conceitos Básicos de Unity (2 semanas)
-
    * Interface do Unity
    * GameObjects e Components
    * Cenas e Prefabs
-* Scripting em Unity (2 semanas)
 
+* Scripting em Unity (2 semanas)
    * Criar scripts em C#
    * Manipulação de GameObjects
    * Eventos e Input do usuário
-### Fase 3: Desenvolvimento do Jogo (90 dias)
-   *Período: 5 de julho a 3 de outubro*
-
-* Planejamento do Jogo (1 semana)
-   * Definir o conceito do jogo
-   * Criar um documento de design do jogo
-
-* Prototipagem (3 semanas)
-
-   * Criar um protótipo básico
-   * Implementar mecânicas principais
-* Desenvolvimento de Funcionalidades (6 semanas)
-
-   * Implementar gráficos e animações
-   * Adicionar sons e música
-   * Criar níveis e desafios
-* Implementação do Comando de Voz (2 semanas)
-
-   * Pesquisar e implementar uma API de reconhecimento de voz (ex: Unity Speech Recognition)
-   * Integrar o comando de voz ao jogo
-
-* Testes e Ajustes (3 semanas)
-   * Testar o jogo com amigos
-   * Ajustar mecânicas e corrigir bugs
-
-### Fase 4: Versionamento com Git (10 dias)
-*Período: 4 a 14 de outubro*
 
 * Introdução ao Git (5 dias)
-
    * Conceitos básicos (repositórios, commits, branches)
    * Criar um repositório para o projeto
-* Colaboração com Git (5 dias)
 
+* Colaboração com Git (5 dias)
    * Clonar repositórios
    * Fazer pull requests
    * Resolver conflitos
 
-### Fase 5: Polimento e Entrega (30 dias)
+* Planejamento do Jogo (1 semana)
+   * Definir o conceito do jogo
+   * Criar um documento de design do jogo (GDD)
+
+### Fase 3: Desenvolvimento do Jogo (90 dias)  
+*Período: 15 de julho a 12 de outubro*
+
+* Prototipagem (3 semanas)
+   * Criar um protótipo básico
+   * Implementar mecânicas principais
+
+* Desenvolvimento de Funcionalidades (7 semanas)
+   * Implementar gráficos e animações
+   * Adicionar sons e música
+   * Criar níveis e desafios
+
+* Implementação do Comando de Voz (2 semanas)
+   * Pesquisar e implementar uma API de reconhecimento de voz (ex: Unity Speech Recognition)
+   * Integrar o comando de voz ao jogo
+
+* Testes e Ajustes (2 semanas)
+   * Testar o jogo com amigos
+   * Ajustar mecânicas e corrigir bugs
+
+### Fase 4: Polimento e Entrega (30 dias)  
 *Período: 15 de outubro a 14 de novembro*
 
 * Polimento do Jogo (3 semanas)
-
    * Melhorar gráficos e sons
-   * Ajustar a jogabilidade
+   * Ajustar a jogabilidade.
+
 * Documentação (1 semana)
+   * Criar documentação do jogo - instruções de instalação e execução
 
-   * Criar documentação do jogo
-   * Instruções de instalação e execução
 * Preparação para Apresentação (1 semana)
-
    * Criar uma apresentação do projeto
    * Ensaiar a apresentação
 
-### Fase 6: Revisão Final e Entrega (30 dias)
+### Fase 5: Revisão Final e Entrega (30 dias)  
 *Período: 15 de novembro a 31 de janeiro*
 
 * Revisão Final (2 semanas)
-
    * Últimos testes e ajustes
    * Garantir que tudo esteja funcionando
-* Entrega do Projeto (1 semana)
 
+* Entrega do Projeto (1 semana)
    * Preparar todos os arquivos para entrega
    * Submeter o projeto
 
