@@ -3,9 +3,9 @@ Welcome to the game-sem-name wiki!
 # Documentação do Projeto: 
 
 ## 1 - Visão Geral
-**Tecnologia:** Unity + C# 8 + .NET 2.1 Standard 
+**Tecnologia:** Unity + C# + .NET 2.1 Standard 
 
-**Resumo do projeto:** O jogo será um 2D pixel de ação, Metroidvania de plataforma, em uma ambientação futurista e Dark Fantasy, mesclando um tema entre fé e ciência. Utilizaremos a engine Unity para renderização e o .NET 2.1 Standard.
+**Resumo do projeto:** O jogo será um 2D pixel de ação, Metroidvania de plataforma, em uma ambientação futurista e Dark Fantasy, em um tema de fé. Utilizaremos a engine Unity para renderização e o .NET 2.1 Standard.
 
 **Objetivo**: Criar um jogo funcional e modular, aplicando os conceitos e paradigmas ensinados na matéria de POO e além disso, entregar um projeto de experiência única, mas com recursos conhecidos de outros jogos (combate, nível, desbloqueio de outras áreas em locais já visitados, entre muitos outros).
 ##
@@ -24,7 +24,7 @@ Metroidvania é uma sub-categoria de jogos criada com base na gameplay de alguns
   * Jogo de plataforma. Ex: Dead Cells, Castlevania, etc.
   * Algumas fases dispostas em grandes cenários que são exploráveis.
   * Jogo em tela cheia.
-  * Serão dispostos na tela as armas e poderes (possivelmente), barra de vida, level e uma barrinha de poderes.
+  * Serão dispostos na tela as armas e ~poderes (possivelmente)~, barra de vida, ~level~ e uma ~barrinha de poderes~. - Por questões de falta de organização no gerenciamento do tempo, excluímos essas partes. Em excluso caso temos a parte de level, já que essa é desnecessária. 
 
 * Extras:
   * Salvamento de progresso em JSON
@@ -77,8 +77,8 @@ Metroidvania é uma sub-categoria de jogos criada com base na gameplay de alguns
    * Definir o conceito do jogo
    * Criar um documento de design do jogo (GDD)
 
-### Fase 3: Desenvolvimento do Jogo (90 dias)  
-*Período: 15 de julho a 12 de outubro*
+### Fase 3: Desenvolvimento do Jogo (128 dias)  
+*Período: 15 de julho a 19 de novembro*
 
 * Prototipagem (3 semanas)
    * Criar um protótipo básico
@@ -97,8 +97,8 @@ Metroidvania é uma sub-categoria de jogos criada com base na gameplay de alguns
    * Testar o jogo com amigos
    * Ajustar mecânicas e corrigir bugs
 
-### Fase 4: Polimento e Entrega (30 dias)  
-*Período: 15 de outubro a 14 de novembro*
+### Fase 4: Polimento e Entrega (60 dias)  
+*Período: 20 de novembro a 31 de Janeiro*
 
 * Polimento do Jogo (3 semanas)
    * Melhorar gráficos e sons
@@ -110,9 +110,6 @@ Metroidvania é uma sub-categoria de jogos criada com base na gameplay de alguns
 * Preparação para Apresentação (1 semana)
    * Criar uma apresentação do projeto
    * Ensaiar a apresentação
-
-### Fase 5: Revisão Final e Entrega (30 dias)  
-*Período: 15 de novembro a 31 de janeiro*
 
 * Revisão Final (2 semanas)
    * Últimos testes e ajustes
