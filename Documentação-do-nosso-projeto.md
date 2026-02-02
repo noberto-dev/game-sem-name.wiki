@@ -1,122 +1,163 @@
-
 Welcome to the game-sem-name wiki!
-# Documentação do Projeto: 
+
+# Documentação do Projeto
+
+---
 
 ## 1 - Visão Geral
-**Tecnologia:** Unity + C# + .NET 2.1 Standard 
 
-**Resumo do projeto:** O jogo será um 2D pixel de ação, Metroidvania de plataforma, em uma ambientação futurista e Dark Fantasy, em um tema de fé. Utilizaremos a engine Unity para renderização e o .NET 2.1 Standard.
+**Tecnologia:** Unity + C# + .NET 2.1 Standard
 
-**Objetivo**: Criar um jogo funcional e modular, aplicando os conceitos e paradigmas ensinados na matéria de POO e além disso, entregar um projeto de experiência única, mas com recursos conhecidos de outros jogos (combate, nível, desbloqueio de outras áreas em locais já visitados, entre muitos outros).
-##
+**Resumo do projeto:**
+O jogo é um 2D pixel de ação e plataforma, com inspiração em Metroidvania, ambientado em um cenário futurista com elementos de Dark Fantasy e temática de fé. O projeto está sendo desenvolvido na engine Unity, com foco em código modular, organização por estados e boas práticas de Programação Orientada a Objetos.
 
-## 2 - **Descrição detalhada do projeto**
+**Objetivo:**
+Criar um jogo funcional e bem estruturado que aplique, na prática, os conceitos ensinados na disciplina de POO, priorizando jogabilidade sólida, arquitetura clara e mecânicas centrais bem implementadas, mesmo que o escopo seja reduzido em relação à ideia inicial.
+
+---
+
+## 2 - Descrição detalhada do projeto
 
 ### O que é um Metroidvania?
 
-Metroidvania é uma sub-categoria de jogos criada com base na gameplay de alguns games antigos famosos: Metroid e Castlevania. Esses jogos tinham algumas mecânicas que os tornaram únicos, como o backtracking, que faz o jogador retornar a áreas já visitadas, mapa interconectado, desbloqueio de habilidades e sidescrolling e uma visão lateralizada.
+Metroidvania é uma subcategoria de jogos caracterizada por:
 
-### 2.1 Funcionalidades do jogo
+* Mapa interconectado
+* Exploração não linear
+* Backtracking (retorno a áreas já visitadas)
+* Progressão baseada em habilidades
+* Visão lateral (sidescrolling)
 
-* Motor do Jogo
+O projeto se inspira nesses conceitos, mas adapta o escopo para ser viável dentro do tempo e da complexidade do desenvolvimento acadêmico.
 
-* Interface Gráfica:
-  * Jogo de plataforma. Ex: Dead Cells, Castlevania, etc.
-  * Algumas fases dispostas em grandes cenários que são exploráveis.
-  * Jogo em tela cheia.
-  * Serão dispostos na tela as armas e ~poderes (possivelmente)~, barra de vida, ~level~ e uma ~barrinha de poderes~. - Por questões de falta de organização no gerenciamento do tempo, excluímos essas partes. Em excluso caso temos a parte de level, já que essa é desnecessária. 
+---
 
-* Extras:
-  * Salvamento de progresso em JSON
-  * Efeitos sonoros (golpes, dano, entre outros)
-  * Possível dublagem real
+## 2.1 Funcionalidades do jogo
 
+### Motor do Jogo
 
+* Unity Engine
+* Programação em C# com foco em POO
+* Uso de State Machines para controle de estados do jogador e inimigos
 
-## **3 - Roadmap: Etapas de entrega do projeto**
+### Interface Gráfica
 
-### Fase 1: Fundamentos de C# e POO (30 dias)  
+* Jogo de plataforma 2D com câmera lateral
+* Cenários exploráveis conectados entre si
+* Sistema de câmera dinâmica utilizando Cinemachine
+* Jogo em tela cheia
+* Interface simplificada contendo:
+
+  * Barra de vida do jogador
+
+> ❗ Funcionalidades originalmente planejadas, mas removidas por escopo e organização de tempo:
+>
+> * Sistema de níveis (level)
+> * Sistema de poderes e barra de poderes
+> * Exibição de habilidades especiais na HUD
+
+### Mecânicas Implementadas
+
+* Movimentação do jogador
+* Pulo e física ajustada
+* Dash
+* Sistema de estados do jogador
+* Sistema de câmera com troca de foco (ex: áreas de puzzle)
+* Colisões e interação com o cenário
+
+### Extras
+
+* Efeitos sonoros básicos (ações do jogador e interações principais)
+
+> ❗ Funcionalidades removidas ou não implementadas:
+>
+> * Salvamento de progresso em JSON
+> * Comandos de voz
+> * Dublagem real
+
+---
+
+## 3 - Roadmap: Etapas de entrega do projeto (Ajustado)
+
+### Fase 1: Fundamentos de C# e POO (30 dias)
+
 *Período: 5 de maio a 4 de junho*
 
-* Introdução ao C# (1 semana)
-   * Sintaxe básica
-   * Tipos de dados
-   * Estruturas de controle (if, loops)
+* Introdução ao C#
 
-* Programação Orientada a Objetos (POO) (3 semanas)
-   * Classes e Objetos
-   * Herança
-   * Polimorfismo
-   * Encapsulamento
-   * Interfaces
+  * Sintaxe básica
+  * Tipos de dados
+  * Estruturas de controle
 
-### Fase 2: Introdução à Unity, Versionamento e Planejamento do Jogo (40 dias)  
+* Programação Orientada a Objetos
+
+  * Classes e objetos
+  * Encapsulamento
+  * Herança
+  * Polimorfismo
+  * Interfaces
+
+---
+
+### Fase 2: Introdução à Unity e Planejamento (40 dias)
+
 *Período: 5 de junho a 14 de julho*
 
-* Instalação e Configuração (2 semanas)
-   * Instalar Unity e configurar o ambiente
-   * Interface do Unity
-   * GameObjects e Components
-   * Cenas e Prefabs
+* Instalação e configuração da Unity
+* Estrutura de projetos
+* GameObjects, Components, Prefabs e Cenas
+* Scripting em Unity
+* Planejamento inicial do jogo
+* Criação do documento de design (GDD simplificado)
 
-* Scripting em Unity (2 semanas)
-   * Criar scripts em C#
-   * Manipulação de GameObjects
-   * Eventos e Input do usuário
+---
 
-* Introdução ao Git (5 dias)
-   * Conceitos básicos (repositórios, commits, branches)
-   * Criar um repositório para o projeto
+### Fase 3: Desenvolvimento do Jogo (128 dias)
 
-* Colaboração com Git (5 dias)
-   * Clonar repositórios
-   * Fazer pull requests
-   * Resolver conflitos
-
-* Planejamento do Jogo (1 semana)
-   * Definir o conceito do jogo
-   * Criar um documento de design do jogo (GDD)
-
-### Fase 3: Desenvolvimento do Jogo (128 dias)  
 *Período: 15 de julho a 19 de novembro*
 
-* Prototipagem (3 semanas)
-   * Criar um protótipo básico
-   * Implementar mecânicas principais
+* Prototipagem
 
-* Desenvolvimento de Funcionalidades (7 semanas)
-   * Implementar gráficos e animações
-   * Adicionar sons e música
-   * Criar níveis e desafios
+  * Movimentação
+  * Câmera
+  * Estados do jogador
 
-* Implementação do Comando de Voz (2 semanas)
-   * Pesquisar e implementar uma API de reconhecimento de voz (ex: Unity Speech Recognition)
-   * Integrar o comando de voz ao jogo
+* Desenvolvimento de funcionalidades
 
-* Testes e Ajustes (2 semanas)
-   * Testar o jogo com amigos
-   * Ajustar mecânicas e corrigir bugs
+  * Mecânicas principais
+  * Ajustes de física
+  * Criação de cenários
+  * Implementação de puzzles
 
-### Fase 4: Polimento e Entrega (60 dias)  
-*Período: 20 de novembro a 31 de Janeiro*
+* Testes e ajustes
 
-* Polimento do Jogo (3 semanas)
-   * Melhorar gráficos e sons
-   * Ajustar a jogabilidade.
+  * Correção de bugs
+  * Ajustes de jogabilidade
 
-* Documentação (1 semana)
-   * Criar documentação do jogo - instruções de instalação e execução
+> ❗ Etapa removida:
+>
+> * Implementação de comando de voz
 
-* Preparação para Apresentação (1 semana)
-   * Criar uma apresentação do projeto
-   * Ensaiar a apresentação
+---
 
-* Revisão Final (2 semanas)
-   * Últimos testes e ajustes
-   * Garantir que tudo esteja funcionando
+### Fase 4: Polimento e Entrega (60 dias)
 
-* Entrega do Projeto (1 semana)
-   * Preparar todos os arquivos para entrega
-   * Submeter o projeto
+*Período: 20 de novembro a 31 de janeiro*
 
+* Polimento
 
+  * Ajustes finais de jogabilidade
+  * Refinamento da câmera e controles
+
+* Documentação
+
+  * Instruções de execução
+  * Explicação da arquitetura do código
+
+* Preparação para apresentação
+
+* Revisão final
+
+* Entrega do projeto
+
+---
